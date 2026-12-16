@@ -1,0 +1,4 @@
+# Git quick start
+git status: Shows currently pending files in the current branch, including staged files and unstaged & tracked files.
+git add: Stages a tracked file, ready to be committed.
+git commit: Saves all staged changes to the branch.
